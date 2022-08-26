@@ -35,6 +35,25 @@ return ex:
 
 <br/>
 
+### GET /api/search/:query
+
+returns a list of players who's names are similar to the input name
+
+request ex: ```/api/players/yuj```
+
+return ex: 
+```json
+[
+{
+"id":27,
+"name":"yujas",
+"rank":2375
+}
+]
+```
+
+<br/>
+
 ### GET /api/matches
 returns all matches. TODO: filters like `?before=`, `?after=`, `?has_player=<query>`
 
