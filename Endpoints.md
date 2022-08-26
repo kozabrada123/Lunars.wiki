@@ -142,7 +142,7 @@ return ex:
 "debuginfo": {
     "time": 24, //μs
     "ability_a": 1625,
-    "ability_b": 1625
+    "ability_b": 1625,
     "expected_a": 0.5, //expected score a
     "expected_b": 0.5, //expected score b
     "actual_a": 0.5, //actual score a
