@@ -29,4 +29,4 @@ These url parameters apply to all GET requests:
 
 * ?limit - sets a limit of entries
 * ?offset - sets an offset for the query
-* ?sort - sorts by columns. Usage: ?sort=rank,name|asc
+* ?sort - sorts by columns. Usage: , divides sorts, a | divides the column and the sort type. ex: ?sort=column,column|type 
